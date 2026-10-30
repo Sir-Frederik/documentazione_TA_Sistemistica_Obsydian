@@ -30,7 +30,7 @@ OWASP sviluppa e mantiene anche **tool** pratici, come ==[[ZAP]]== (*Zed Attack 
 
 
 ## Nel Nostro Progetto
-La pipeline OWASP gira sul server `ubuntu@ta-server-openvas` (`51.75.196.150`) e copre tutti i [[Tipi di Analisi di Sicurezza]] — dal codice sorgente fino al runtime.
+La pipeline OWASP gira sul server `ubuntu@ta-server-openvas` (`51.75.196.150`) e copre tutti i [[Tipi di analisi di sicurezza]] — dal codice sorgente fino al runtime.
 
 
 | Pagina                                | Contenuto                                                            |

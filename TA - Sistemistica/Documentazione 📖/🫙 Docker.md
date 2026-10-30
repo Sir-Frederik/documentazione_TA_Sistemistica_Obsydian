@@ -1,5 +1,5 @@
 
-È la più popolare piattaforma per la creazione e gestione dei [[container]]. Permette di pacchettizzare, distribuire ed eseguire applicazioni in ambienti isolati, eliminando per sempre il problema *"sul mio computer funzionava"*.
+È la più popolare piattaforma per la creazione e gestione dei [[Container]]. Permette di pacchettizzare, distribuire ed eseguire applicazioni in ambienti isolati, eliminando per sempre il problema *"sul mio computer funzionava"*.
 
 A differenza delle macchine virtuali, Docker non emula un intero sistema operativo, ma condivide il kernel della macchina host (il server fisico), risultando estremamente **leggero, veloce da avviare e poco avido di risorse (RAM/CPU)**.
 
@@ -36,12 +36,12 @@ Se un'applicazione è composta da più servizi (es. un server web + un database 
 È il sistema di networking interno di Docker. Permette di creare **reti virtuali isolate**. I container che si trovano sulla stessa "Docker Network" possono comunicare tra loro usando semplicemente i loro nomi (es. il container web chiama direttamente il container `db`), rimanendo invisibili e irraggiungibili dall'esterno per questioni di sicurezza.
 
 ### 🐝 Docker Swarm (Menzione storica/alternativa)
-È lo strumento nativo di Docker per raggruppare più server fisici e gestirli come un unico grande cluster. Oggigiorno è usato raramente nei grandi progetti, poiché è stato di fatto soppiantato dallo standard di mercato: **[[Kubernetes]]**.
+È lo strumento nativo di Docker per raggruppare più server fisici e gestirli come un unico grande cluster. Oggigiorno è usato raramente nei grandi progetti, poiché è stato di fatto soppiantato dallo standard di mercato: **[[👨‍✈️Kubernetes]]**.
 
 ---
 
 ## 🚀 Orchestrazione su Larga Scala
-Quando si hanno **molti container** da gestire su decine o centinaia di macchine (cluster), si ha bisogno di bilanciamento del carico, auto-riavvio se un container cade e aggiornamenti senza disservizi. In questi scenari enterprise, Docker da solo non basta più. Entra in gioco **[[Kubernetes]]** (K8s), che usa Docker (o Containerd) come motore, ma si occupa di orchestrare tutto il sistema dall'alto.
+Quando si hanno **molti container** da gestire su decine o centinaia di macchine (cluster), si ha bisogno di bilanciamento del carico, auto-riavvio se un container cade e aggiornamenti senza disservizi. In questi scenari enterprise, Docker da solo non basta più. Entra in gioco **[[👨‍✈️Kubernetes]]** (K8s), che usa Docker (o Containerd) come motore, ma si occupa di orchestrare tutto il sistema dall'alto.
 
 ---
 

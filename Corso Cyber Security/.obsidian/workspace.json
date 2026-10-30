@@ -8,84 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "71fd3c85e87461ce",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Scapy 🐍.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Scapy 🐍"
-            }
-          },
-          {
-            "id": "e2313538461fa41d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Technitium MAC Address Changer.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Technitium MAC Address Changer"
-            }
-          },
-          {
-            "id": "1e14f8b9c08879f9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Penetration Testing.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Penetration Testing"
-            }
-          },
-          {
             "id": "b545295242ac73bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Corso SOC junior/SOC - Security Operations Center.md",
+                "file": "Corso SOC junior/CERT-CSIRT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,11 +28,59 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "SOC - Security Operations Center"
+              "title": "CERT-CSIRT"
+            }
+          },
+          {
+            "id": "967516291c114d0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Corso SOC junior/Proxy.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Proxy"
+            }
+          },
+          {
+            "id": "ec1df0ad4615432f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Corso SOC junior/Device e software di protezione.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Device e software di protezione"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -163,8 +139,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 261.5072784423828,
-    "collapsed": true
+    "width": 261.5072784423828
   },
   "right": {
     "id": "af563a677bf873c8",
@@ -242,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Corso SOC junior/SOC - Security Operations Center.md",
+                "file": "Corso SOC junior/SIEM - Security Information and Event Management.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -270,45 +245,45 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "b545295242ac73bc",
+  "active": "967516291c114d0d",
   "lastOpenFiles": [
-    "Pasted image 20261020164826.png",
-    "Pasted image 20261020162814.png",
-    "Corso SOC junior",
+    "Corso SOC junior/Device e software di protezione.md",
+    "Corso SOC junior/Proxy.md",
+    "Corso SOC junior/Firewall 🔥🧱.md",
+    "Corso SOC junior/SIEM - Security Information and Event Management.md",
+    "Corso SOC junior/CERT-CSIRT.md",
+    "Immagini/Pasted image 20261020164826.png",
+    "Immagini/Pasted image 20261020170313.png",
+    "Immagini/Pasted image 20261022123218.png",
+    "Immagini/Pasted image 20261022162835.png",
     "Corso SOC junior/SOC - Security Operations Center.md",
+    "Corso SOC junior/l'Analista SOC.md",
+    "Senza nome.md",
+    "Immagini/Pasted image 20261020162814.png",
+    "Rdp.md",
+    "Corso SOC junior/SOAR - Security Orchestration Automation and Response.md",
+    "Corso SOC junior/Porte di rete.md",
+    "Protocollo UDP.md",
+    "Corso SOC junior/Vulnerability Assessment.md",
+    "Corso SOC junior/Protocollo RDP.md",
+    "Corso SOC junior/Attacco Brute Force.md",
+    "Corso SOC junior/NOC - Network operation Center.md",
+    "Scapy 🐍.md",
+    "Corso SOC junior",
     "Penetration Testing.md",
     "Technitium MAC Address Changer.md",
     "Spoofing.md",
-    "Scapy 🐍.md",
     "3) Exploitation.md",
     "OSINT.md",
     "Exploitation.md",
     "External Pentest.md",
-    "Senza nome.md",
     "Protocollo ARP.md",
     "Modello ISO - OSI.md",
-    "Protocollo UDP.md",
-    "Protocollo ICMP.md",
-    "Protocollo IP.md",
-    "Pasted image 20260526120833.png",
-    "Pasted image 20260526120749.png",
+    "Immagini/Pasted image 20260526120833.png",
+    "Immagini/Pasted image 20260526120749.png",
     "Pasted image 20260526113610.png",
-    "Modello.md",
-    "Catch The Flag - CTF 🚩.md",
-    "4) Privilege Escalation.md",
-    "2) Enumerazione.md",
-    "1) Scansione.md",
     "Immagini/Screenshot 2026-04-02 170131.png",
-    "Pasted image 20260521170604.png.md",
-    "Protocollo TCP.md",
-    "Zenmap ☯️.md",
-    "Wireshark 🦈.md",
     "Immagini/Pasted image 20260521164428.png",
-    "Immagini/Pasted image 20260525114307.png",
-    "Immagini/Pasted image 20260525123304.png",
-    "Immagini/Pasted image 20260525151447.png",
-    "Immagini/Pasted image 20260525151733.png",
-    "Protocollo.md",
     "Immagini"
   ]
 }

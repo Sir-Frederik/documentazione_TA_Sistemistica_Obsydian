@@ -82,16 +82,16 @@ A differenza di Samba AD DC e FreeIPA — che richiedono che i client si uniscan
 
 ##### Funzionalità rilevanti per il nostro caso d'uso
 
-| Funzionalità | Descrizione |
-|---|---|
-| **Script remoti** | Esecuzione di PowerShell, Batch, Python su uno o più endpoint |
-| **Gestione utenti locali** | Tramite script: disabilitazione account, rimozione da gruppi |
+| Funzionalità                      | Descrizione                                                                    |
+| --------------------------------- | ------------------------------------------------------------------------------ |
+| **Script remoti**                 | Esecuzione di PowerShell, Batch, Python su uno o più endpoint                  |
+| **Gestione utenti locali**        | Tramite script: disabilitazione account, rimozione da gruppi                   |
 | **Blocco installazioni software** | Policy via Windows Installer, SRP, chiavi di registro — deployabili via script |
-| **Patch Management** | Gestione Windows Update centralizzata con policy per severità |
-| **Check e alert** | Monitoraggio CPU, RAM, disco, servizi con notifiche email/SMS/webhook |
-| **Remote Desktop / Shell** | Accesso remoto tramite integrazione MeshCentral |
-| **Automazione** | Task pianificati e policy di automazione per gruppo di client |
-| **Installazione software** | Deploy silenzioso di applicazioni tramite script PowerShell |
+| **Patch Management**              | Gestione Windows Update centralizzata con policy per severità                  |
+| **Check e alert**                 | Monitoraggio CPU, RAM, disco, servizi con notifiche email/SMS/webhook          |
+| **Remote Desktop / Shell**        | Accesso remoto tramite integrazione MeshCentral                                |
+| **Automazione**                   | Task pianificati e policy di automazione per gruppo di client                  |
+| **Installazione software**        | Deploy silenzioso di applicazioni tramite script PowerShell                    |
 
 > ℹ️ TRMM è compatibile con **Windows 7, 8.1, 10, 11** in tutte le edizioni — inclusa **Home** — e con Windows Server dalla versione 2008 R2 in poi.
 

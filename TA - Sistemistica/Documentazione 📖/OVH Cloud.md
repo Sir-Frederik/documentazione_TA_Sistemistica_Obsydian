@@ -1,5 +1,5 @@
 Vai su **public cloud** in alto e a sinistra Compute: **Instances**
-Le **pool** sono del nodo di [[Kubernetes]], gli altri sono invece **server Standalone**
+Le **pool** sono del nodo di [[👨‍✈️Kubernetes]], gli altri sono invece **server Standalone**
 
 Senza pool sono le Vm che noi teniamo nei vari ambienti.
 

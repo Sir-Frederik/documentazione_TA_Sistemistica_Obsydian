@@ -58,7 +58,7 @@
 - [[🛡️ AppArmor]]
 - [[📒Auditd]]
 - [[🕵️‍♀️ OpenVAS]]
-- [[🔐 Keycloak]]
+- [[🔐Keycloak]]
 - [[👤 SSSD]]
 - [[🔐StrongSwan]] (Charon)
 

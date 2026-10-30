@@ -1,4 +1,4 @@
-I **[[crontab]]** (cron table) sono file di configurazione in sistemi Unix/Linux che pianificano l'esecuzione automatica di comandi o script a intervalli regolari (**Batch**). Sono gestiti dal demone cron e permettono di automatizzare attività ripetitive.
+I **[[Crontab]]** (cron table) sono file di configurazione in sistemi Unix/Linux che pianificano l'esecuzione automatica di comandi o script a intervalli regolari (**Batch**). Sono gestiti dal demone cron e permettono di automatizzare attività ripetitive.
 
 Un **cron job** è invece la singola istruzione o il compito specifico pianificato all'interno di tale file. In sintesi: ==_crontab_ contiene l'agenda, il _cron job_ è l'evento segnato in agenda==
 

@@ -1,3 +1,8 @@
+---
+creato:
+---
+
+
 Per prima cosa devi sapere se Il registry deve essere raggiungibile **solo dall'interno** (team) o anche da CI/CD esterni tipo [[🫖Jenkins]].
 La prassi di installazione del [[🫙 Docker]] è la stessa, solo che nel caso servisse non esposto, bisogna limitare la ==porta *443*== col firewall.
 

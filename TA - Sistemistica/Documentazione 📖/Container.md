@@ -2,7 +2,7 @@ I container sono dei pacchetti leggere che contengono un'applicazione e tutto ci
 
 I container vengono creati a partire da una **Immagine**. 
 L'**immagine** è È un **modello di sola lettura** che contiene tutto il necessario per eseguire un'applicazione. Sistema operativo, dipendenze, configurazioni, codice.
-Le immagini sono costruite a **strati (layers)**, e ogni strato è di sola lettura. Ogni volta che il [[📦 Docker|dockerfile]] avvia un'istruzione, genera un nuovo strato.
+Le immagini sono costruite a **strati (layers)**, e ogni strato è di sola lettura. Ogni volta che il [[🫙 Docker|dockerfile]] avvia un'istruzione, genera un nuovo strato.
 Se due immagini usano lo stesso strato, viene scaricato una sola volta.^113a42
 
 L'esecuzione stessa dell'immagine è un **container** e se ne possono creare diversi dalla stessa  immagine.
