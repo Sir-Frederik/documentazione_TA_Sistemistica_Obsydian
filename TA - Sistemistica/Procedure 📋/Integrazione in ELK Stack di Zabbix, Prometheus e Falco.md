@@ -124,7 +124,7 @@ Questo tipo di minacce non è intercettabile né da SonarQube (che analizza il c
 
 Per coprire questo gap esistono due approcci principali nel nostro contesto Kubernetes: **Falco** e la combo **Wazuh + Tetragon**.
 ### [[🚨Falco]]
-Falco è un progetto **CNCF** ( Cloud Native Computing Foundation) specializzato nel ==runtime security per i [[Container| container]] e [[👨‍✈️Kubernetes]]==. 
+Falco è un progetto **CNCF** ( Cloud Native Computing Foundation) specializzato nel ==runtime security per i [[🫙Container| container]] e [[👨‍✈️Kubernetes]]==. 
 Monitora le syscall del kernel tramite **eBPF** (o kernel module) e quindi ==genera alert quando rileva comportamenti anomali rispetto alle **regole predefinite**==.
 
 ##### Punti di forza:

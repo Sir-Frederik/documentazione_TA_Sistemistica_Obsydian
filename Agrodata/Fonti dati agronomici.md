@@ -75,10 +75,10 @@ Il disciplinare della Campania prescrive **questa** formula per l'ETo:
 ETo = (9,862 + 15,120 × Tmax − 9,028 × Tmin) / 1000
 ```
 
-E la regola operativa:
+==E la regola operativa: si irriga quando:==
 
 ```
-si irriga quando   Σ (ETo × kc − P)   ≥   Vmax
+   Σ (ETo × kc − P)   ≥   Vmax
 ```
 
 > [!danger] Non mescolare le due ETo Quella **non è** la Penman-Monteith FAO. È una formula semplificata che usa **solo Tmax e Tmin**. I `kc` del disciplinare campano sono **calibrati su quella ETo lì**.

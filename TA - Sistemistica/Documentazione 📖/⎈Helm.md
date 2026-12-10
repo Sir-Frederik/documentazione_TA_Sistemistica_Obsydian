@@ -7,7 +7,7 @@
 
 ## 🤯 Il problema che risolve
 
-Per far girare un'applicazione su Kubernetes servono tanti file YAML: il **Deployment** (quali [[Container]] avviare e quante copie), il **Service** (come raggiungerli in rete), la **ConfigMap** (la configurazione), il **Secret** (password e chiavi), l'**Ingress** (come esporli all'esterno)... e tutto questo **per ogni microservizio**.
+Per far girare un'applicazione su Kubernetes servono tanti file YAML: il **Deployment** (quali [[🫙Container]] avviare e quante copie), il **Service** (come raggiungerli in rete), la **ConfigMap** (la configurazione), il **Secret** (password e chiavi), l'**Ingress** (come esporli all'esterno)... e tutto questo **per ogni microservizio**.
 
 Ora immagina 20 microservizi e 4 ambienti (dev, collaudo, preprod, produzione). I file sono quasi identici tra un ambiente e l'altro: cambiano solo pochi dettagli, come la versione dell'immagine, il database a cui puntare o il numero di repliche. Copiarli e ritoccarli a mano è la ricetta perfetta per il disastro 🔥: basta un indirizzo sbagliato e la produzione si ritrova a puntare al DB di collaudo.
 

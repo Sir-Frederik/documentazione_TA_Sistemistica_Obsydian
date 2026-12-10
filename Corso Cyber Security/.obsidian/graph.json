@@ -1,44 +1,72 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
-  "showOrphans": true,
+  "hideUnresolved": true,
+  "showOrphans": false,
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "tag:#ProcessiDiAttacco  ",
+      "query": "path:\"01 - Reti e protocolli\"  ",
       "color": {
         "a": 1,
-        "rgb": 14048348
+        "rgb": 8941793
       }
     },
     {
-      "query": "tag:#Strumento  ",
+      "query": "path:\"02 - Strumenti di analisi\"  ",
       "color": {
         "a": 1,
         "rgb": 14069084
       }
     },
     {
-      "query": "tag:#Protocollo  ",
+      "query": "path:\"03 - Attacchi e minacce\"  ",
       "color": {
         "a": 1,
-        "rgb": 11392604
+        "rgb": 16133129
+      }
+    },
+    {
+      "query": "path:\"04 - Penetration Testing\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 15659533
+      }
+    },
+    {
+      "query": "path:\"05 - SOC\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 788733
+      }
+    },
+    {
+      "query": "path:\"06 - Strumenti di difesa\" path:",
+      "color": {
+        "a": 1,
+        "rgb": 520770
+      }
+    },
+    {
+      "query": "path:\"07 - Incident Response\" path:\"07 - Incident Response\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1965325
       }
     }
   ],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": false,
+  "collapse-forces": true,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.9999999999999984,
+  "scale": 4.316936676980601,
   "close": true
 }

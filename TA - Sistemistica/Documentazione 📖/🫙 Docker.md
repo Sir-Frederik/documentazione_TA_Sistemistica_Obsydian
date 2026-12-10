@@ -1,5 +1,5 @@
 
-È la più popolare piattaforma per la creazione e gestione dei [[Container]]. Permette di pacchettizzare, distribuire ed eseguire applicazioni in ambienti isolati, eliminando per sempre il problema *"sul mio computer funzionava"*.
+È la più popolare piattaforma per la creazione e gestione dei [[🫙Container]]. Permette di pacchettizzare, distribuire ed eseguire applicazioni in ambienti isolati, eliminando per sempre il problema *"sul mio computer funzionava"*.
 
 A differenza delle macchine virtuali, Docker non emula un intero sistema operativo, ma condivide il kernel della macchina host (il server fisico), risultando estremamente **leggero, veloce da avviare e poco avido di risorse (RAM/CPU)**.
 

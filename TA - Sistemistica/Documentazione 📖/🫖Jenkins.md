@@ -3,7 +3,7 @@
 
 - **CI**: Ogni **modifica** al codice viene automaticamente **Testata**
 - **CD**: Il codice testato viene automaticamente **Distribuito**
-Ogni volta che uno sviluppatore modifica il codice, Jenkins può automaticamente scaricare il nuovo codice dal Repository, compilarlo, eseguire test automatici, creare pacchetti o [[Container]], distribuire l'applicazione sui server (**deploy**).
+Ogni volta che uno sviluppatore modifica il codice, Jenkins può automaticamente scaricare il nuovo codice dal Repository, compilarlo, eseguire test automatici, creare pacchetti o [[🫙Container]], distribuire l'applicazione sui server (**deploy**).
 
 ### Pipeline
 

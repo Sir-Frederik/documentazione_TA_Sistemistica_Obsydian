@@ -1,8 +1,8 @@
- **Kubernetes** (per gli amici **K8s**, perché tra la *K* e la *s* ci sono 8 lettere 🤓) è la piattaforma che **orchestra i [[Container]]**: decide dove farli girare, li riavvia se cadono, li moltiplica quando c'è traffico e li aggiorna senza disservizi.
+ **Kubernetes** (per gli amici **K8s**, perché tra la *K* e la *s* ci sono 8 lettere 🤓) è la piattaforma che **orchestra i [[🫙Container]]**: decide dove farli girare, li riavvia se cadono, li moltiplica quando c'è traffico e li aggiorna senza disservizi.
 
 Nato in casa **Google** e oggi gestito dalla **CNCF** (Cloud Native Computing Foundation), è diventato lo standard di fatto per far girare applicazioni a microservizi.
 
-Se [[🫙 Docker|Docker]] ti insegna a costruire e avviare **un** container, Kubernetes serve quando ne hai **centinaia** sparsi su tante macchine e non puoi certo badare a ciascuno a mano. 🐑🐑🐑
+Se [[🫙 Docker]] ti insegna a costruire e avviare **un** container, Kubernetes serve quando ne hai **centinaia** sparsi su tante macchine e non puoi certo badare a ciascuno a mano. 🐑🐑🐑
 
 ---
 
@@ -133,4 +133,4 @@ kubectl port-forward svc/mia-app 8080:80 -n collaudo       # raggiungi un serviz
 
 > **Kubernetes** = la capitaneria di porto 🏛️🚢: le dici **cosa** vuoi (quanti container, di che versione, raggiungibili come) e lei lo realizza e lo **mantiene** nel tempo, riavviando, spostando e aggiornando da sola. Un termostato, ma per le applicazioni. 🌡️☸️
 
-*Vedi anche:* [[⎈Helm|Helm]] · [[🔐 Keycloak|Keycloak]] · [[1-04-26  Call con Alessandro- intro kubernetes]] · [[29-10-2026 Hotfix in produzione, registro Docker e sicurezza della catena di build]]
+*Vedi anche:* [[⎈Helm|Helm]] · [[🔐 Keycloak|Keycloak]] · [[1-04-26  Call intro kubernetes]] · [[29-10-2026 Hotfix in produzione, registro Docker e sicurezza della catena di build]]

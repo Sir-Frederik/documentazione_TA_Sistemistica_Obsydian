@@ -1,20 +1,82 @@
 {
   "main": {
-    "id": "ecdb7b1ff239f44e",
+    "id": "d2776bbbbc26713d",
     "type": "split",
     "children": [
       {
-        "id": "2d5748871a013fc5",
+        "id": "24c2686cfaef22de",
         "type": "tabs",
         "children": [
           {
-            "id": "5f1fa5caef757ce6",
+            "id": "db9be93ab9a0f7f0",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Documentazione 📖/👥ELK STACK - Elastic Stack.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "title": "👥ELK STACK - Elastic Stack"
+            }
+          },
+          {
+            "id": "20c6c1386391d1e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Documentazione 📖/🦸🏻‍♂️OWASP.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "🦸🏻‍♂️OWASP"
+            }
+          },
+          {
+            "id": "9ed80cb670269717",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Riunioni e report🗣️/Report/17-11-2026 Verifica servizi del cluster esposti su Internet.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "17-11-2026 Verifica servizi del cluster esposti su Internet"
             }
           }
         ]
@@ -23,20 +85,20 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "8bc985c6c95e0968",
+    "id": "efb58b1c99521e00",
     "type": "split",
     "children": [
       {
-        "id": "17af19226e859df9",
+        "id": "6d58d8a6679f1776",
         "type": "tabs",
         "children": [
           {
-            "id": "19bea1141c5aa54f",
+            "id": "8da8c3143790de22",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTime",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -46,7 +108,7 @@
             }
           },
           {
-            "id": "f3f9b67aa9daa695",
+            "id": "f21e6f2c509cfa4d",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -56,18 +118,21 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "byModifiedTimeReverse"
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "Ricerca"
             }
           },
           {
-            "id": "c6a8cbd74ed0caf4",
+            "id": "bdcd727c5ccdee58",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Segnalibri"
             }
@@ -76,23 +141,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 220.5
+    "width": 200
   },
   "right": {
-    "id": "b1590987d5b3c016",
+    "id": "5d319597da5bebc8",
     "type": "split",
     "children": [
       {
-        "id": "53a1ee513e07a2e3",
+        "id": "cc264515980fea36",
         "type": "tabs",
         "children": [
           {
-            "id": "91ac4162761cdbb3",
+            "id": "c95f718f0afd9cdc",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Procedure/Integrazione in ELK Stack.md",
+                "file": "NewsLetters 📨/TA Security Newsletter 03 - Qualcuno pensi ai frigoriferi!.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,15 +167,16 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Riferimenti a Integrazione in ELK Stack"
+              "title": "Riferimenti"
             }
           },
           {
-            "id": "170e853a5ceae90e",
+            "id": "010c4154bd491359",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "NewsLetters 📨/TA Security Newsletter 03 - Qualcuno pensi ai frigoriferi!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -119,7 +185,7 @@
             }
           },
           {
-            "id": "585df44395c46e75",
+            "id": "522decd8807a5a70",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -134,7 +200,7 @@
             }
           },
           {
-            "id": "542a13adbeef11da",
+            "id": "eca61bb66553789c",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -148,12 +214,12 @@
             }
           },
           {
-            "id": "4c87c432ff899dc8",
+            "id": "3be189d4fc080fb2",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "ISO 27001/Vademecum - Come valutare e censire un rischio 💣🤔.md",
+                "file": "NewsLetters 📨/TA Security Newsletter 03 - Qualcuno pensi ai frigoriferi!.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -162,74 +228,66 @@
               "title": "Struttura"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 329.89996337890625,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
       "switcher:Apri selettore rapido": false,
-      "daily-notes:Apri nota giornaliera": false,
       "graph:Apri vista grafo": false,
       "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
       "templates:Inserisci modello": false,
       "command-palette:Apri riquadro comandi": false,
       "bases:Crea nuova Base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false
+      "file-cleaner-redux:Clean files": false
     }
   },
-  "active": "19bea1141c5aa54f",
+  "active": "db9be93ab9a0f7f0",
   "lastOpenFiles": [
-    "ISO 27001 🎖️/Vademecum - Come valutare e censire un rischio 💣🤔.md",
-    "ISO 27001 🎖️/Risoluzione non conformità Stage 2 (CER-123).md",
-    "ISO 27001 🎖️/Non Conformità ISO 27001 — A.8.20 e A.8.10.md",
-    "ISO 27001 🎖️/Dropdown jira per i rischi.md",
-    "ISO 27001 🎖️/ISO 27001 - Registro delle domande aperte.md",
-    "ISO 27001 🎖️",
-    "Riunioni 🗣️/31-08-2026  Aggiornamento ISO 27001.md",
-    "Riunioni 🗣️/29-10-2026 Hotfix in produzione, registro Docker e sicurezza della catena di build.md",
-    "Riunioni 🗣️/29-07-26  Gestione rischi su Jira e documentazione ISO 27001.md",
-    "Riunioni 🗣️/28-04-26 Aggiornamento – Catena di sicurezza applicativa.md",
-    "Riunioni 🗣️/27-04-26 - Organizzazione del lavoro per Penetration Testing.md",
-    "Riunioni 🗣️/23-04-26 - Definizione pipeline di sicurezza e penetration testing – Protezione Civile.md",
-    "Riunioni 🗣️/26-05-26 Evoluzione infrastrutturale, sicurezza e migrazione CD.md",
-    "Riunioni 🗣️/20-07-26 Gestione rischi e ISO 27001.md",
-    "Riunioni 🗣️/17-09-2026 Checklist documentazione - stato e assegnazioni.md.md",
-    "Riunioni 🗣️/15-06-26 Sicurezza, CI-CD e infrastruttura.md",
-    "Riunioni 🗣️/13-05-26 Governance infrastrutturale, monitoraggio e sicurezza.md",
-    "Riunioni 🗣️/13-04-26 Impostazione obiettivi documentazioni e manutenzione server..md",
-    "Riunioni 🗣️/1-04-26 -Call con Adriano - intro obiettivi.md",
-    "Riunioni 🗣️/10-09-2026 GDPR, ISO 27001 e Dlgs 231-2001 con Elios e Synertech.md",
-    "Riunioni 🗣️/01-06-26  Data Warehouse, multitenancy e certificazioni.md",
-    "Riunioni 🗣️/1-04-26  Call con Alessandro- intro kubernetes.md",
-    "Riunioni 🗣️",
-    "Procedure 📋/OWASP/config.env — Guida alle Variabili.md",
-    "Procedure 📋/OWASP/Script di Routine OWASP.md",
-    "Procedure 📋/OWASP/Analisi AI con Ollama.md",
+    "NewsLetters 📨/Schema NewsLetter.md",
+    "NewsLetters 📨/TA Security Newsletter 04 - OUTlook.md",
+    "Riunioni e report🗣️/Report/17-11-2026 Verifica servizi del cluster esposti su Internet.md",
+    "Documentazione 📖/🦸🏻‍♂️OWASP.md",
     "Procedure 📋/OWASP/📎OWASP — Troubleshooting.md",
-    "Procedure 📋/Vedere i  Servizi del server.md",
-    "Procedure 📋/OWASP",
-    "Procedure 📋",
-    "NewsLetters 📨",
-    "Immagini 🖼️/Pasted image 20261001130640.png",
-    "Immagini 🖼️/Pasted image 20261001125854.png",
-    "Immagini 🖼️/Pasted image 20261001124930.png",
-    "Immagini 🖼️/Pasted image 20261001124912.png",
-    "Immagini 🖼️/Pasted image 20261001124528.png",
-    "Immagini 🖼️/Pasted image 20260729171444.png",
-    "Immagini 🖼️/Pasted image 20260723125645.png",
-    "Immagini 🖼️/Pasted image 20260630124050.png",
-    "Immagini 🖼️/Pasted image 20260630123818.png",
-    "Immagini 🖼️/Pasted image 20260630123705.png",
-    "Immagini 🖼️",
-    "Nuova cartella",
-    "NewsLetters/sedSD8h3N",
-    "NewsLetters/Schema NewsLetter.base",
-    "Senza nome.base"
+    "Documentazione 📖/🎯DVWA.md",
+    "NewsLetters 📨/TA Security Newsletter 08 - Ave, Cesare.md",
+    "NewsLetters 📨/TA Security Newsletter 07 - Che PEC-cato.md",
+    "images (1).jpg",
+    "Pasted image 20261209103918.png",
+    "Pasted image 20261209103837.png",
+    "NewsLetters 📨/Bozze 🗑️/TA Security Newsletter 2 - Battaglia informatica (bozza originale).md",
+    "NewsLetters 📨/Bozze 🗑️/TA Security Newsletter 04 (scaffold schema).md",
+    "NewsLetters 📨/Bozze 🗑️/TA Security Newsletter 05 (scaffold).md",
+    "NewsLetters 📨/TA Security Newsletter 01 - Calendar Phishing.md",
+    "NewsLetters 📨/TA Security Newsletter 06 - Tu, robot.md",
+    "NewsLetters 📨/TA Security Newsletter 05 - Venerdì Nero.md",
+    "NewsLetters 📨/TA Security Newsletter 03 - Qualcuno pensi ai frigoriferi!.md",
+    "Riunioni e report🗣️/29-10-2026 Hotfix in produzione, registro Docker e sicurezza della catena di build.md",
+    "NewsLetters 📨/Immagini NL03/2_KeePass_File_Importa.jpg",
+    "NewsLetters 📨/Immagini NL03/1_Google_esporta_password.jpg",
+    "Riunioni e report🗣️/Report/Resoconto sicurezza cluster TA_K8S_Svil.md",
+    "Pasted image 20261130151111.png",
+    "giphy.gif",
+    "hacker-pc.gif",
+    "Riunioni e report🗣️/31-08-2026  Aggiornamento ISO 27001.md",
+    "Pasted image 20261130151405.png",
+    "images.jpg",
+    "NewsLetters 📨/Bozze 🗑️/NL05 - pre-correzione refusi.md",
+    "Riunioni e report🗣️/Riunione aggiornamento Nis2.md",
+    "Documentazione 📖/SonarQube.md",
+    "Documentazione 📖/🫖Jenkins.md",
+    "Documentazione 📖/Tipi di analisi di sicurezza.md",
+    "Riunioni e report🗣️/13-04-26 Impostazione obiettivi documentazioni e manutenzione server..md",
+    "NIS2.md",
+    "Riunioni e report🗣️/Report",
+    "Riunioni 🗣️/log.json",
+    "Riunioni 🗣️/sedHgjV26",
+    "Riunioni e report🗣️/10-09-2026 GDPR, ISO 27001 e Dlgs 231-2001 con Elios e Synertech.md"
   ]
 }

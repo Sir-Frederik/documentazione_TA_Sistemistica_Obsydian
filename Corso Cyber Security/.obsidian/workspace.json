@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b545295242ac73bc",
+            "id": "ab117688b93b658a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Corso SOC junior/CERT-CSIRT.md",
+                "file": "00 - Fondamenti/Contabilità (Accounting).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -23,7 +23,31 @@
                   "sortOrder": "alphabetical",
                   "showSearch": false,
                   "searchQuery": "",
-                  "backlinkCollapsed": true,
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Contabilità (Accounting)"
+            }
+          },
+          {
+            "id": "2873450fa36e7f9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05 - SOC/CERT-CSIRT.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
                   "unlinkedCollapsed": true
                 }
               },
@@ -32,12 +56,12 @@
             }
           },
           {
-            "id": "967516291c114d0d",
+            "id": "31f72a1a7791e9fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Corso SOC junior/Proxy.md",
+                "file": "05 - SOC/SOAR - Security Orchestration Automation and Response.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,16 +76,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Proxy"
+              "title": "SOAR - Security Orchestration Automation and Response"
             }
           },
           {
-            "id": "ec1df0ad4615432f",
+            "id": "a0d6972f34cc6ae5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Corso SOC junior/Device e software di protezione.md",
+                "file": "00 - Fondamenti/Non ripudio.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,11 +100,58 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Device e software di protezione"
+              "title": "Non ripudio"
+            }
+          },
+          {
+            "id": "e7ec9aba2355c109",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 - Attacchi e minacce/Ingegneria sociale.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Ingegneria sociale"
+            }
+          },
+          {
+            "id": "8d1e88b99f7e5ba7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 - Fondamenti/Triade CIA.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Triade CIA"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,7 +171,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "byCreatedTime",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -114,7 +185,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "soar",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -135,11 +206,13 @@
               "title": "Segnalibri"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 261.5072784423828
+    "width": 306.05662536621094,
+    "collapsed": true
   },
   "right": {
     "id": "af563a677bf873c8",
@@ -217,7 +290,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Corso SOC junior/SIEM - Security Information and Event Management.md",
+                "file": "00 - Fondamenti/Disponibilità.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -245,45 +318,53 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "967516291c114d0d",
+  "active": "ab117688b93b658a",
   "lastOpenFiles": [
-    "Corso SOC junior/Device e software di protezione.md",
-    "Corso SOC junior/Proxy.md",
-    "Corso SOC junior/Firewall 🔥🧱.md",
-    "Corso SOC junior/SIEM - Security Information and Event Management.md",
-    "Corso SOC junior/CERT-CSIRT.md",
-    "Immagini/Pasted image 20261020164826.png",
-    "Immagini/Pasted image 20261020170313.png",
-    "Immagini/Pasted image 20261022123218.png",
-    "Immagini/Pasted image 20261022162835.png",
-    "Corso SOC junior/SOC - Security Operations Center.md",
-    "Corso SOC junior/l'Analista SOC.md",
-    "Senza nome.md",
-    "Immagini/Pasted image 20261020162814.png",
-    "Rdp.md",
-    "Corso SOC junior/SOAR - Security Orchestration Automation and Response.md",
-    "Corso SOC junior/Porte di rete.md",
-    "Protocollo UDP.md",
-    "Corso SOC junior/Vulnerability Assessment.md",
-    "Corso SOC junior/Protocollo RDP.md",
-    "Corso SOC junior/Attacco Brute Force.md",
-    "Corso SOC junior/NOC - Network operation Center.md",
-    "Scapy 🐍.md",
-    "Corso SOC junior",
-    "Penetration Testing.md",
-    "Technitium MAC Address Changer.md",
-    "Spoofing.md",
-    "3) Exploitation.md",
-    "OSINT.md",
-    "Exploitation.md",
-    "External Pentest.md",
-    "Protocollo ARP.md",
-    "Modello ISO - OSI.md",
-    "Immagini/Pasted image 20260526120833.png",
-    "Immagini/Pasted image 20260526120749.png",
-    "Pasted image 20260526113610.png",
-    "Immagini/Screenshot 2026-04-02 170131.png",
-    "Immagini/Pasted image 20260521164428.png",
-    "Immagini"
+    "05 - SOC/CERT-CSIRT.md",
+    "00 - Fondamenti/Contabilità (Accounting).md",
+    "05 - SOC/SOAR - Security Orchestration Automation and Response.md",
+    "Immagini/Pasted image 20261210121222.png",
+    "00 - Fondamenti/Non ripudio.md",
+    "03 - Attacchi e minacce/Ingegneria sociale.md",
+    "00 - Fondamenti/Autenticazione.md",
+    "00 - Fondamenti/Integrità.md",
+    "00 - Fondamenti/Accounta.md",
+    "00 - Fondamenti/Autorizzazione.md",
+    "Immagini/Pasted image 20261209161559.png",
+    "Immagini/Pasted image 20261209161254.png",
+    "00 - Fondamenti/Riservatezza.md",
+    "Immagini/bugs-daffy.gif",
+    "Immagini/Pasted image 20261203155142.png",
+    "Immagini/Pasted image 20261203155001.png",
+    "00 - Fondamenti/Triade CIA.md",
+    "00 - Fondamenti/Modello AAA.md",
+    "Immagini/Pasted image 20261203124353.png",
+    "Immagini/Pasted image 20261203124323.png",
+    "00 - Fondamenti/Disponibilità.md",
+    "00 - Fondamenti/Non - repudiation.md",
+    "05 - SOC/SIEM - Security Information and Event Management.md",
+    "06 - Strumenti di difesa/Firewall 🔥🧱.md",
+    "Immagini/Pasted image 20261201165253.png",
+    "Immagini/Pasted image 20261201121708.png",
+    "03 - Attacchi e minacce/Rischio.md",
+    "00 - Fondamenti/Fondamenti di sicurezza.md",
+    "05 - SOC/SOC - Security Operations Center.md",
+    "00 - Fondamenti",
+    "03 - Attacchi e minacce/Tipologia di attacchi.md",
+    "04 - Penetration Testing/Vulnerability Assessment.md",
+    "03 - Attacchi e minacce/Security Awareness.md",
+    "03 - Attacchi e minacce/Spoofing.md",
+    "04 - Penetration Testing/Shell Privilegiata.md",
+    "04 - Penetration Testing/2) Enumerazione.md",
+    "04 - Penetration Testing/Capture The Flag - CTF 🚩.md",
+    "07 - Incident Response",
+    "06 - Strumenti di difesa",
+    "05 - SOC",
+    "04 - Penetration Testing",
+    "03 - Attacchi e minacce",
+    "02 - Strumenti di analisi",
+    "01 - Reti e protocolli",
+    "Senza nome",
+    "Corso SOC junior"
   ]
 }

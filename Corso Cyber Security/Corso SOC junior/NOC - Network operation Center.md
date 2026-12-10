@@ -1,1 +1,0 @@
-Gruppo che si occupa degli apparati di rete
